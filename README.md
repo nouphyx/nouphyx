@@ -1,18 +1,26 @@
+<div align="center">
+
 # Hello there 👋
 
-💻 Web Developer by day
-🎮 Game Developer by night
+**💻 Web Developer by day &nbsp;•&nbsp; 🎮 Game Developer by night**
 
-## 🛠 &nbsp;Languages and Tools :
-![Go](https://cdn.simpleicons.org/go)
-![Godot Engine](https://cdn.simpleicons.org/godotengine)
-![TypeScript](https://cdn.simpleicons.org/typescript)
-![JavaScript](https://cdn.simpleicons.org/javascript)
-![Vue.js](https://cdn.simpleicons.org/vuedotjs)
-![Lua](https://cdn.simpleicons.org/lua)
-![Luau](https://cdn.simpleicons.org/luau)
-![Haxe](https://cdn.simpleicons.org/haxe)
-![Python](https://cdn.simpleicons.org/python)
-![PHP](https://cdn.simpleicons.org/php)
-![Docker](https://cdn.simpleicons.org/docker)
-![Kubernetes](https://cdn.simpleicons.org/kubernetes)
+---
+
+### 🛠 Languages & Tools
+
+<p>
+  <img src="https://cdn.simpleicons.org/go" alt="Go" title="Go" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript" alt="TypeScript" title="TypeScript" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" title="JavaScript" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/vuedotjs" alt="Vue.js" title="Vue.js" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/php" alt="PHP" title="PHP" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/python" alt="Python" title="Python" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/godotengine" alt="Godot Engine" title="Godot Engine" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/lua/4B7BEC" alt="Lua" title="Lua" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/luau/00A2FF" alt="Luau" title="Luau" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/haxe" alt="Haxe" title="Haxe" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker" alt="Docker" title="Docker" width="32" height="32" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kubernetes" alt="Kubernetes" title="Kubernetes" width="32" height="32" />
+</p>
+
+</div>
