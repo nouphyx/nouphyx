@@ -24,9 +24,9 @@ Main Quest:  Forging "prismwake" — a turn-based JRPG
 
 **🌙 Moonlit Craft · Game Engines & Lore Scripting**
 <p>
-  <img src="https://cdn.simpleicons.org/godotengine" alt="Godot Engine" title="Godot Engine" width="28" height="28" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/lua/4B7BEC" alt="Lua" title="Lua" width="28" height="28" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/luau/00A2FF" alt="Luau" title="Luau" width="28" height="28" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/godotengine" alt="Godot Engine" title="Godot Engine" width="28" height="28" />&nbsp;&nbsp;
   <img src="./assets/haxe.svg" alt="Haxe" title="Haxe" width="28" height="28" />&nbsp;&nbsp;
   <img src="./assets/haxeflixel.svg" alt="HaxeFlixel" title="HaxeFlixel" width="28" height="28" />
 </p>
