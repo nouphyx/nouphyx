@@ -5,7 +5,6 @@
 ```yaml
 Alignment:   Chaotic Productive
 Dual-Class:  Web Artisan (Day) / Realm Forger (Night)
-Main Quest:  Forging "prismwake" — a turn-based JRPG
 ```
 
 ---
